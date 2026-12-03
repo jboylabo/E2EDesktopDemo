@@ -1,0 +1,15 @@
+{
+  "name": "e2e-desktop-demo",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build:app": "xcodebuild -project E2EDesktopDemo.xcodeproj -scheme E2EDesktopDemo -configuration Debug -derivedDataPath build build",
+    "doctor": "e2e doctor",
+    "test:e2e": "e2e run",
+    "test:e2e:headed": "e2e run --headed"
+  },
+  "devDependencies": {
+    "@e2e-dev/desktop": "0.1.1",
+    "e2e": "^0.26.1"
+  }
+}

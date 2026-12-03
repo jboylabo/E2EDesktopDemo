@@ -1,0 +1,41 @@
+# ---- npm ----
+node_modules/
+
+# ---- Xcode build output ----
+# xcodebuild -derivedDataPath build (npm run build:app)
+build/
+DerivedData/
+
+# Xcode user-specific state
+xcuserdata/
+*.xcuserstate
+*.xcscmblueprint
+*.xccheckout
+*.moved-aside
+*.pbxuser
+*.mode1v3
+*.perspectivev3
+
+# Build artifacts / coverage
+*.hmap
+*.ipa
+*.dSYM.zip
+*.dSYM
+*.gcno
+*.gcda
+*.profraw
+
+# Swift Package Manager
+.swiftpm/
+.build/
+
+# ---- e2e runner output ----
+# results, traces, reports, artifacts
+.e2e/
+# NOTE: agent.act recordings in .e2e/cache/ may be committed for CI replay
+# if agent steps are added later (see https://e2e.com/docs/cache).
+
+# ---- macOS / editors ----
+.DS_Store
+.vscode/
+.idea/
